@@ -8,11 +8,10 @@ from logistic_cipher import (
 
 st.set_page_config(page_title="Logistic Cipher Demo", layout="centered")
 
-st.title("Chaotic Encryption w/ Logistic Map")
-st.write("Explore how the logistic map xn+1 = r·xn·(1−xn) can be used for a simple stream cipher.")
+st.title("Using a Logistic Map for Chaotic Encryption")
 
 # --- Inputs ---
-plaintext = st.text_area("Enter plaintext:", "Hello chaos world!")
+plaintext = st.text_area("Enter plaintext:", "This is a sample text, Hi I'm Sai Ashish Vure, 2022A7PS0016H taking the course Nonlinear Dynamics & Chaos")
 r = st.slider("Parameter r", 2.5, 4.0, 3.99, 0.0001)
 x0 = st.number_input("Initial value x₀ (0 < x₀ < 1)", value=0.3456789, min_value=0.0, max_value=1.0)
 
